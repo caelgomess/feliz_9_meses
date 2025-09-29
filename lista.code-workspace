@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../OneDrive/Documentos/Projeto/PythonPURO/lista"
+		},
+		{
+			"path": "../../OneDrive/Documentos/Projeto/PythonPURO/python"
+		},
+		{
+			"path": "../../OneDrive/Documentos/Projeto/PythonPURO/while_for_if"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lista"
+	}
+}

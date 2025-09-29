@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz 9 Meses, Meu Amor ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ffdee9, #b5fffc);
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      margin-top: 30px;
+      color: #d63384;
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.2em;
+      color: #444;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      margin: 30px;
+    }
+    .gallery img, .gallery video {
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .surprise-btn {
+      margin: 20px;
+      padding: 12px 24px;
+      background: #ff4d6d;
+      border: none;
+      border-radius: 25px;
+      color: white;
+      font-size: 1.2em;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .surprise-btn:hover {
+      transform: scale(1.05);
+    }
+    .hidden-message {
+      display: none;
+      font-size: 1.3em;
+      color: #d63384;
+      margin-top: 20px;
+      animation: fadeIn 2s forwards;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <h1>Feliz 9 Meses, Meu Amor ❤️</h1>
+  <p>
+    Hoje completamos 9 meses juntos, e cada dia ao seu lado é um presente.
+    Obrigado por ser minha parceira, meu sorriso e minha motivação.
+    Eu te amo! 💕
+  </p>
+
+  <div class="gallery">
+    <!-- Foto 1 -->
+    <img src="554208692_1303654444563306_6196537799774387438_n_.jpg" alt="Foto 1">
+
+    <!-- Vídeo -->
+    <video src="video1.mp4" controls muted></video>
+
+    <!-- Foto 2 -->
+    <img src="554806651_1241447784668240_3280084972431983804_n_.jpg" alt="Foto 2">
+
+    <!-- Foto 3 -->
+    <img src="556118662_32483510164581319_4435191416900211999_n.jpg" alt="Foto 3">
+  </div>
+
+  <button class="surprise-btn" onclick="showMessage()">Abrir Surpresa 💌</button>
+  <div id="message" class="hidden-message">
+    Sou muito feliz, meu amor. você é tudo mais especial da minha vida hoje, absolutamente tudo para mim. 
+    muitas coisas boas estão por vir, vivemos umas aventuras ontem muito diferente, fizemos muitas coisas boas, excelentes juntos e, está apenas começando
+    Você é a melhor parte da minha vida. Feliz 9 meses, minha princesa! ❤️✨
+  </div>
+  <h4>
+    fiz algo básico amor, mas só para não passar batido. estava muito cansado, mas foi excelente, sem explicação o dia de ontem.
+  </h4>
+
+  <audio id="bgMusic" src="mymusic.mp3" preload="auto"></audio>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+
+    window.addEventListener('load', () => {
+      const music = document.getElementById('bgMusic');
+      music.play().catch(err => {
+        console.log('Não foi possível reproduzir automaticamente:', err);
+      });
+    });
+  </script>
+</body>
+</html>
